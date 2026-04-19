@@ -1,26 +1,18 @@
 # Translation Glossary (Do Not Translate)
 
-- Access control lists (ACLs)
-- Account admin
-- ACID
-- Add Data UI
-- ADLS (Azure Data Lake Storage)
 - Agent Bricks
 - Agent Supervisor
 - AI/BI dashboards
 - AI/BI Genie
-- ai_extract()
-- ai_query()
 - AI2 Wildbench
 - ALHF
 - Amazon S3
 - ANSI
 - Apache Spark
-- Application programming interface (API)
-- Artificial intelligence (AI)
-- Attention mechanism
+- API
+- AI
 - Auto Loader
-- Automated machine learning (AutoML)
+- AutoML
 - Autoregressive
 - Autoscaling
 - Autotermination
@@ -28,11 +20,9 @@
 - Azure Data Factory (ADF)
 - Azure Databricks
 - Batch ingestion
-- Bge-large-en model
-- Bronze layer
-- Business intelligence (BI)
+- Bge-large-en
+- BI
 - Catalog
-- Catalog UI
 - Change data capture (CDC)
 - Change data feed (CDF)
 - Chandy-Lamport algorithm
@@ -134,6 +124,7 @@
 - Liquid Clustering
 - Machine Learning (ML)
 - MCP
+- MLFlow
 - MERGE
 - Model Serving
 - OLAP
