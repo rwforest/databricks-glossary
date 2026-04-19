@@ -1,0 +1,174 @@
+# Translation Glossary (Do Not Translate)
+
+- Access control lists (ACLs)
+- Account admin
+- ACID
+- Add Data UI
+- ADLS (Azure Data Lake Storage)
+- Agent Bricks
+- Agent Supervisor
+- AI/BI dashboards
+- AI/BI Genie
+- ai_extract()
+- ai_query()
+- AI2 Wildbench
+- ALHF
+- Amazon S3
+- ANSI
+- Apache Spark
+- Application programming interface (API)
+- Artificial intelligence (AI)
+- Attention mechanism
+- Auto Loader
+- Automated machine learning (AutoML)
+- Autoregressive
+- Autoscaling
+- Autotermination
+- AWS
+- Azure Data Factory (ADF)
+- Azure Databricks
+- Batch ingestion
+- Bge-large-en model
+- Bronze layer
+- Business intelligence (BI)
+- Catalog
+- Catalog UI
+- Change data capture (CDC)
+- Change data feed (CDF)
+- Chandy-Lamport algorithm
+- ChatGPT
+- CHECK constraint
+- CI / CD
+- cloudFiles
+- Cluster autoscaling
+- Cluster policies
+- Cluster tags
+- Column masks
+- Command-line interface (CLI)
+- Continuous processing
+- Convolutional neural networks (CNNs)
+- COPY INTO command
+- Cosine similarity
+- CPU
+- CREATE TABLE command
+- Customer-managed keys (CMKs)
+- Databricks
+- Databricks Apps
+- Databricks Asset Bundles
+- Databricks Assistant
+- Databricks CLI
+- Databricks Data Intelligence Platform
+- Databricks File System (DBFS)
+- Databricks Foundation Model API
+- Databricks Genie
+- Databricks IQ
+- Databricks Labs
+- Databricks Lakehouse
+- Databricks MLOps stack
+- Databricks Model Serving
+- Databricks Partner Connect
+- Databricks Runtime (DBR)
+- Databricks SQL (DBSQL)
+- Databricks Unit (DBU)
+- Databricks Workflows
+- Data Ingestion
+- Data Intelligence Platform
+- Data lakehouse
+- Data lineage
+- DBRX
+- Declarative Pipelines
+- Deep clones
+- Deep learning
+- Deep neural networks (DNNs)
+- Deep Research
+- Defragmentation
+- Deletion Vectors
+- Delta bronze layer
+- Delta Lake
+- Delta Live Tables (DLT)
+- Delta log
+- Delta Sharing
+- Delta UniForm
+- DistributedDataParallel (DDP)
+- Document Q&A
+- Dynamic view
+- Encoder and decoder network
+- Epoch markers
+- ERP/CRM systems
+- ETL
+- Exploratory data analysis (EDA)
+- Feature engineering
+- FeatureEngineeringClient
+- Fivetran
+- FMAPI (Foundation Model API)
+- Foundation Model
+- Fully Sharded Data Parallel (FSDP)
+- Gartner Magic Quadrant
+- GCP
+- GCS
+- GenAI
+- Generative artificial intelligence (GenAI)
+- Generative Bricks
+- Genie Code
+- Glass Box approach
+- Gold layer
+- GPT (Generative Pre-trained Transformer)
+- GPU
+- Hadoop systems
+- Hierarchical Navigable Small World (HNSW)
+- Hugging Face
+- Hybrid PaaS
+- Identity and access control
+- IP access lists
+- JSON
+- Kafka
+- Knowledge Assistant
+- Lakeflow Connect
+- Lakeflow Declarative Pipelines
+- Lakehouse
+- Lakehouse Federation
+- LangChain
+- LangChainTool
+- Large Language Model (LLM)
+- Large language model operations (LLMOps)
+- Liquid Clustering
+- Machine Learning (ML)
+- MCP
+- MERGE
+- Model Serving
+- OLAP
+- OLTP
+- Open Deep Research
+- Pandas profiling
+- Parquet files
+- Partner Connect
+- PII
+- PowerBI
+- Pytorch FSDP
+- Ray Train
+- RDMA
+- REST API
+- Retrieval Augmented Generation (RAG)
+- Review App
+- SCD
+- SCIM
+- SDK
+- Service Principal
+- SKU
+- Spark Connect
+- Spark Streaming
+- Spark Structured Streaming
+- SQL
+- Structured Streaming
+- Token Management API
+- UC (Unity Catalog)
+- UCI
+- UI
+- Unity Catalog
+- VACUUM
+- Vector database
+- Vector Search
+- VL
+- VLM
+- VM
+- Z-ordering
